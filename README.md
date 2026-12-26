@@ -1,10 +1,10 @@
 <img src="icon.png" width="96" alt="">
 
-# Drop Rumble
+# Jungle Drop Mayhem
 
 A puzzle battle game for Android phones. Drag tiles to match three, build chains, and bury your rival.
 
-**[Download Drop-Rumble.apk](https://github.com/GoochMcTaint/Drop-Rumble-Download/raw/main/Drop-Rumble.apk)**
+**[Download Jungle Drop Mayhem](https://github.com/GoochMcTaint/Drop-Rumble-Download/raw/main/Drop-Rumble.apk)**
 
 To install it, open the file on your phone. Android asks once to allow installs from your browser. To update, download it
 again and install it over the old one: your progress stays.
