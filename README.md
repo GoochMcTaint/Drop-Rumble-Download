@@ -2,7 +2,7 @@
 
 # Jungle Drop Mayhem
 
-A puzzle battle game for Android phones. Drag tiles to match three, build chains, and bury your rival.
+A puzzle battle game for Android phones. The Windows and Steam Deck / Linux versions are [here](https://github.com/GoochMcTaint/Jungle-Drop-Mayhem/releases/latest). Drag tiles to match three, build chains, and bury your rival.
 
 **[Download Jungle Drop Mayhem](https://github.com/GoochMcTaint/Drop-Rumble-Download/raw/main/Drop-Rumble.apk)**
 
